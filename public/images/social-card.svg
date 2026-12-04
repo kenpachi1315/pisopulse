@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="66" y1="32" x2="1087" y2="611" gradientUnits="userSpaceOnUse"><stop stop-color="#101C32"/><stop offset="1" stop-color="#080D1A"/></linearGradient>
+    <linearGradient id="card" x1="701" y1="180" x2="1085" y2="493" gradientUnits="userSpaceOnUse"><stop stop-color="#182A45"/><stop offset="1" stop-color="#101929"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="28" fill="url(#bg)"/>
+  <path d="M748 62h390v390H748z" stroke="#526B8E" stroke-opacity=".14"/>
+  <path d="M846 62v390M944 62v390M1042 62v390M748 160h390M748 258h390M748 356h390" stroke="#526B8E" stroke-opacity=".12"/>
+  <rect x="76" y="71" width="54" height="54" rx="15" fill="#193459" stroke="#5798DA" stroke-opacity=".55"/>
+  <path d="M86 99h8l5-12 8 24 6-16 4 4h7" stroke="#63D1F3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="108" fill="#F8FAFC" font-family="Inter,Arial,sans-serif" font-size="31" font-weight="750" letter-spacing="-1.6">Piso<tspan fill="#6BCBF2">Pulse</tspan></text>
+  <rect x="78" y="207" width="8" height="8" rx="4" fill="#22D3EE"/>
+  <text x="102" y="215" fill="#A9BEDB" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">PISONET MANAGEMENT</text>
+  <text x="76" y="317" fill="#F8FAFC" font-family="Inter,Arial,sans-serif" font-size="61" font-weight="740" letter-spacing="-3">Smarter PisoNet</text>
+  <text x="76" y="389" fill="#74B9FF" font-family="Inter,Arial,sans-serif" font-size="61" font-weight="740" letter-spacing="-3">Management.</text>
+  <text x="80" y="445" fill="#C1CCDB" font-family="Inter,Arial,sans-serif" font-size="23">Smarter PisoNet Management. Simplified.</text>
+  <rect x="747" y="150" width="384" height="346" rx="19" fill="url(#card)" stroke="#405879"/>
+  <text x="780" y="190" fill="#96B1D1" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">SYSTEM CONCEPT</text>
+  <rect x="847" y="226" width="184" height="74" rx="12" fill="#193253" stroke="#4387C9"/>
+  <rect x="866" y="244" width="36" height="36" rx="9" fill="#1D4A72" stroke="#579FCE"/>
+  <path d="M875 253h18v18h-18zM871 274h26" stroke="#93D7F3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="915" y="257" fill="#F2F7FD" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="650">Central server</text>
+  <text x="915" y="278" fill="#99ACC5" font-family="Inter,Arial,sans-serif" font-size="10">Shop management</text>
+  <path d="M939 301v43M829 344h219M829 344v24M939 344v24M1048 344v24" stroke="#54B5D9" stroke-opacity=".7" stroke-width="2"/>
+  <g><rect x="775" y="369" width="106" height="83" rx="11" fill="#121F33" stroke="#354D6B"/><rect x="819" y="380" width="19" height="19" rx="4" fill="#263C59"/><path d="M821 396h15M828.5 399v5" stroke="#B3C8E0" stroke-width="1.5"/><text x="812" y="425" fill="#E4EDF7" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">PC 01</text><text x="798" y="442" fill="#94A3B8" font-family="Inter,Arial,sans-serif" font-size="9">Workstation</text></g>
+  <g><rect x="887" y="369" width="106" height="83" rx="11" fill="#102A39" stroke="#277D91"/><circle cx="940" cy="389" r="10" fill="#16495B"/><text x="936" y="394" fill="#85E7F4" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">₱</text><text x="910" y="425" fill="#E4EDF7" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">Coinslot</text><text x="903" y="442" fill="#94A3B8" font-family="Inter,Arial,sans-serif" font-size="9">Shared access</text></g>
+  <g><rect x="999" y="369" width="106" height="83" rx="11" fill="#121F33" stroke="#354D6B"/><rect x="1043" y="380" width="19" height="19" rx="4" fill="#263C59"/><path d="M1045 396h15M1052.5 399v5" stroke="#B3C8E0" stroke-width="1.5"/><text x="1036" y="425" fill="#E4EDF7" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700">PC 02</text><text x="1022" y="442" fill="#94A3B8" font-family="Inter,Arial,sans-serif" font-size="9">Workstation</text></g>
+  <text x="835" y="475" fill="#91A1B6" font-family="Inter,Arial,sans-serif" font-size="9">Illustrative system diagram</text>
+</svg>
