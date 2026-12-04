@@ -71,9 +71,9 @@ The `.github/workflows/deploy.yml` workflow runs on pushes to `main` and manual 
 3. On GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
 4. Open **Actions**, wait for **Verify and Deploy PisoPulse Website** to complete, and use the Pages URL shown by the deployment job.
 
-For the default project-site URL, the workflow derives the base path and public site URL from the repository name and owner. For a custom domain or a repository named `OWNER.github.io`, set the repository Actions variables `BASE_PATH=/` and `SITE_URL=https://your-domain/` (or the appropriate root URL) before the next build.
+For the default project-site URL, the workflow derives the base path and public site URL from the repository name and owner. It automatically uses `/` and the owner root URL for a repository named `OWNER.github.io`. For a custom domain, set the repository Actions variables `BASE_PATH=/` and `SITE_URL=https://your-domain/` before the next build.
 
-Future pushes to `main` repeat the checks and deploy only after a successful build. This project has not been pushed or published.
+The current project-site deployment is at `https://kenpachi1315.github.io/pisopulse/`. After transfer to the `PisoPulse` organization and rename to `pisopulse.github.io`, the root Pages URL will be `https://pisopulse.github.io/`. Future pushes to `main` repeat the checks and deploy only after a successful build.
 
 ## Owner-supplied information before public launch
 
